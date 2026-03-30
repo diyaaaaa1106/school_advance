@@ -1,1 +1,1 @@
-web: gunicorn school_advance.wsgi
+web: gunicorn school_advance.wsgi:application

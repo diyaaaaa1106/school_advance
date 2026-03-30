@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: django-app
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn school_advance.wsgi:application
+    envVars:
+      - key: DJANGO_SECRET_KEY
+        value: 0)oujd^5vq9#05o45#76&v8ii1a!94f!f-z)+qnb^v+m9z(pfg
+      - key: DEBUG
+        value: False
+      - key: ALLOWED_HOSTS
+        value: school-advance-service.onrender.com

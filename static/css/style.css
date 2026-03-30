@@ -313,7 +313,7 @@ section{
 /* teacher */
 
 .teacher{
-  background: url(images/teacher-bg.png) no-repeat;
+  background-image: url("/static/css/images/teacher-bg.png") no-repeat;
   background-position: center;
   background-size: cover;
 }
